@@ -1,0 +1,233 @@
+{
+  "koorui-e24": {
+    "asin": "B0DHNR2V4T",
+    "price": "79.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/713hFYMwwdL._AC_SL1500_.jpg",
+    "id": "koorui-e24"
+  },
+  "hkc-27": {
+    "asin": "B0G9298HN6",
+    "price": "129.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61WBdOq93SL._AC_SL1500_.jpg",
+    "id": "hkc-27"
+  },
+  "msi-mp252": {
+    "asin": "B0CS3SS1Q3",
+    "price": "99.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/816KnXm7wCL._AC_SL1500_.jpg",
+    "id": "msi-mp252"
+  },
+  "acer-ek241": {
+    "asin": "B0DM679R7F",
+    "price": "69.90",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71zmTcZocoL._AC_SL1500_.jpg",
+    "id": "acer-ek241"
+  },
+  "glab-magnetic": {
+    "asin": "B0GX2GZ6WG",
+    "price": "99.95",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71sHEBuGMXL._AC_SL1500_.jpg",
+    "id": "glab-magnetic"
+  },
+  "rii-combo": {
+    "asin": "B087X2RC32",
+    "price": "23.79",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71Fy1VS0WdL._AC_SL1500_.jpg",
+    "id": "rii-combo"
+  },
+  "glab-titan": {
+    "asin": "B0DSCCTSN7",
+    "price": "41.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71UNEjKBLJL._AC_SL1500_.jpg",
+    "id": "glab-titan"
+  },
+  "tecurs-gaming": {
+    "asin": "B0CRD5G38M",
+    "price": "48.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/817ZN+8kWnL._AC_SL1500_.jpg",
+    "id": "tecurs-gaming"
+  },
+  "iclever-bt": {
+    "asin": "B0BVM34ZJZ",
+    "price": "39.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61muLf2HrJL._AC_SL1500_.jpg",
+    "id": "iclever-bt"
+  },
+  "razer-basilisk-2": {
+    "asin": "B097F8H1MC",
+    "price": "42.86",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61AcT0ZuO3L._AC_SL1500_.jpg",
+    "id": "razer-basilisk-2"
+  },
+  "logitech-bt": {
+    "asin": "B0DBJ5PBLT",
+    "price": "209.28",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71I-Vg61hZL._AC_SL1500_.jpg",
+    "id": "logitech-bt"
+  },
+  "attack-shark": {
+    "asin": "B0FBFTFVPT",
+    "price": "28.04",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/51v0fzbfYjL._AC_SL1500_.jpg",
+    "id": "attack-shark"
+  },
+  "risophy-ergo": {
+    "asin": "B0BCJC3GCY",
+    "price": "32.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61qN9d08hgL._AC_SL1500_.jpg",
+    "id": "risophy-ergo"
+  },
+  "wowssyo": {
+    "asin": "B0FT84N68F",
+    "price": "12.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/513mp1-PODL._AC_SL1500_.jpg",
+    "id": "wowssyo"
+  },
+  "agilestic-desk": {
+    "asin": "B0FJYCLGBP",
+    "price": "149.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61ZFZxvVjWL._AC_SL1500_.jpg",
+    "id": "agilestic-desk"
+  },
+  "sanodesk-el": {
+    "asin": "B0DWN2MD68",
+    "price": "142.49",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61Rd-3xPkXL._AC_SL1500_.jpg",
+    "id": "sanodesk-el"
+  },
+  "isunirm-gaming": {
+    "asin": "B0F9WZWRZ2",
+    "price": "59.32",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71CtdTTJ7AL._AC_SL1500_.jpg",
+    "id": "isunirm-gaming"
+  },
+  "amazon-basics-desk": {
+    "asin": "B09HTZKF9Z",
+    "price": "118.79",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/513tU8+uCeL._AC_SL1500_.jpg",
+    "id": "amazon-basics-desk"
+  },
+  "coleshome-rgb": {
+    "asin": "B0F2GCPPYM",
+    "price": "104.49",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/81qFV2wPzKL._AC_SL1500_.jpg",
+    "id": "coleshome-rgb"
+  },
+  "logitech-g733-audio": {
+    "asin": "B07W6H7PY2",
+    "price": "149.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71mGNXSFX8L._AC_SL1500_.jpg",
+    "id": "logitech-g733-audio"
+  },
+  "fifine-usb": {
+    "asin": "B0C4KVBBZM",
+    "price": "59.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61b8-3KARZL._AC_SL1500_.jpg",
+    "id": "fifine-usb"
+  },
+  "tonor-pro": {
+    "asin": "B0CCVBQRFX",
+    "price": "59.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61EZnm+ijZL._AC_SL1500_.jpg",
+    "id": "tonor-pro"
+  },
+  "logitech-webcam": {
+    "asin": "B006A2Q81M",
+    "price": "59.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71eGb1FcyiL._AC_SL1500_.jpg",
+    "id": "logitech-webcam"
+  },
+  "xunata-rgb2": {
+    "asin": "B0CN6WDX8Y",
+    "price": "15.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61qq9AhrTyL._AC_SL1000_.jpg",
+    "id": "xunata-rgb2"
+  },
+  "hexagonal-rgb": {
+    "asin": "B0BDKJ88FZ",
+    "price": "29.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61-be2rpZ1L._AC_SL1500_.jpg",
+    "id": "hexagonal-rgb"
+  },
+  "xiaomi-light": {
+    "asin": "B08W2C5W59",
+    "price": "57.56",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/51XVpQn0xVL._AC_SL1348_.jpg",
+    "id": "xiaomi-light"
+  },
+  "hotut-rgb": {
+    "asin": "B0C1RSR54G",
+    "price": "10.11",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71pq5O6AewL._AC_SL1500_.jpg",
+    "id": "hotut-rgb"
+  },
+  "elgato-deck": {
+    "asin": "B09738CV2G",
+    "price": "121.67",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61kmUcPNlBL._AC_SL1500_.jpg",
+    "id": "elgato-deck"
+  },
+  "seventable": {
+    "asin": "B0D8KYFHCS",
+    "price": "94.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71LVya01DQL._AC_SL1500_.jpg",
+    "id": "seventable"
+  },
+  "ktc-165": {
+    "asin": "B0FP2MZ8P7",
+    "price": "154.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71MJgrvADtL._AC_SL1500_.jpg",
+    "id": "ktc-165"
+  },
+  "koorui-24": {
+    "asin": "B0C23M7Y9V",
+    "price": "104.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71BCJbGg6pL._AC_SL1500_.jpg",
+    "id": "koorui-24"
+  },
+  "msi-forge-kb": {
+    "asin": "B0FSLT33D3",
+    "price": "43.10",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/71OI63zdOAL._AC_SL1500_.jpg",
+    "id": "msi-forge-kb"
+  },
+  "rk-r75": {
+    "asin": "B0FBRS49FR",
+    "price": "88.99",
+    "listPrice": null,
+    "image": "https://m.media-amazon.com/images/I/61LBrnUUM9L._AC_SL1500_.jpg",
+    "id": "rk-r75"
+  }
+}
